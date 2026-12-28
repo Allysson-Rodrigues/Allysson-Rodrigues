@@ -1,134 +1,84 @@
 # Allysson Rodrigues
-**AI-assisted engineering workflows | Backend systems, tooling, and scoped automation**
 
-<p>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=16&duration=3000&pause=600&color=6B7280&vCenter=true&width=840&lines=Reliable+delivery+through+clear+contracts+and+reviewable+automation;Backend+systems%2C+developer+tooling%2C+and+MCP-connected+workflows;AI-assisted+execution+without+lowering+the+verification+bar" alt="Typing SVG" />
-  </a>
-</p>
+**Full-Stack Engineer (TypeScript, Node.js, React, PostgreSQL) | Governed Agentic Workflows, Linux & DevSecOps**
+
 <p>
   <a href="https://allyssonrodrigues.dev" target="_blank">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-allyssonrodrigues.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
+  <a href="https://g.dev/AllyssonRodrigues" target="_blank">
+    <img alt="Google Dev" src="https://img.shields.io/badge/g.dev-AllyssonRodrigues-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  </a>
+  <a href="mailto:contato@allyssonrodrigues.dev">
+    <img alt="Email" src="https://img.shields.io/badge/Email-contato%40allyssonrodrigues.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://x.com/AllyssonRodriig" target="_blank">
+    <img alt="X" src="https://img.shields.io/badge/X-@AllyssonRodriig-111827?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
 </p>
 
-I build software with a strong bias toward explicit contracts, predictable delivery, and reviewable automation. I am currently studying Systems Development at SENAI PR, with a focus on backend systems, developer tooling, and AI-assisted workflows that stay useful under real engineering constraints.
+I build full-stack web systems, developer tooling, and governed AI engineering workflows with a strong bias toward explicit contracts, automated verification, and supply-chain security. Based in São José dos Pinhais, PR, Brazil — studying Systems Development at SENAI PR and running a daily Linux (Fedora Workstation) engineering stack.
 
 ---
 
-## Principles
-- Explicit contracts over implicit behavior.
-- Validation should be part of the workflow, not a cleanup step.
-- Automation is only useful when scope, permissions, and failure modes are clear.
-- Reliable delivery depends on repeatable systems, not improvised heroics.
+## Engineering Principles
 
----
-
-## Workflow
-I use AI tooling as part of a disciplined engineering loop rather than as a substitute for judgment. The objective is faster iteration with small diffs, legible decisions, and concrete validation at every meaningful step.
-
-Typical approach:
-1. Explore with research-first tooling and map the problem space.
-2. Plan with explicit constraints, success criteria, and validation paths.
-3. Implement in small, reviewable changes with local verification.
-4. Escalate to specialist agents only when the task genuinely benefits from them.
-5. Close with concrete checks and a clear record of tradeoffs.
-
-Core surfaces:
-
-| Surface | Role |
-| --- | --- |
-| **Gemini CLI** | Research, exploration, and first-pass synthesis |
-| **Claude Code** | Deep reasoning, structural review, and hard debugging passes |
-| **Codex** | Local implementation, refactors, validation loops, and focused edits |
-| **Antigravity** | Scoped sessions, routing, and bounded decomposition |
-| **MCP** | Explicit connectivity between project context, services, and tools |
+- **Explicit contracts over implicit behavior:** clear boundaries, ADRs, and deterministic gates beat tribal knowledge.
+- **Verification is part of the loop:** static analysis, automated tests, secret scanning, and signed commits run before merge — never as cleanup.
+- **Scoped, safe automation:** AI agents accelerate exploration, refactoring, and review inside kernel sandboxes with explicit human-in-the-loop gates for high-impact changes.
+- **Security by default:** SSH-signed commits, SHA-pinned GitHub Actions, read-only workflow tokens, and minimal blast radius.
 
 ---
 
 ## Selected Work
-- [Petshop Small Breeds Premium](https://github.com/Allysson-Rodrigues/petshop-small-breeds-premium) - full-stack system with admin operations, auth flows, booking requests, and deployment discipline.
-- [Voice Note AI](https://github.com/Allysson-Rodrigues/voice-note-ai) - Windows-first dictation workflow with Azure Speech-to-Text, safe text injection, and adaptive suggestions.
-- [Clean Express API](https://github.com/Allysson-Rodrigues/clean-express-api) - API structure centered on validation, consistent errors, and explicit architectural boundaries.
-- [Backend TS Foundations](https://github.com/Allysson-Rodrigues/backend-ts-foundations) - Node.js and TypeScript practice focused on consistency, contracts, and delivery fundamentals.
-- [TradingView Indicator](https://github.com/Allysson-Rodrigues/tradingview-indicator) - Pine Script experiments for structured technical analysis and trading automation.
+
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+| [**Petshop Small Breeds Premium**](https://github.com/Allysson-Rodrigues/petshop-small-breeds-premium) | Full-Stack Production Platform | React, TypeScript, Express, Prisma, PostgreSQL, JWT + RBAC admin dashboard, E2E tests · [Live App](https://app.allyssonrodrigues.tech) |
+| [**Voice Note AI**](https://github.com/Allysson-Rodrigues/voice-note-ai) | Desktop AI Dictation App | Electron, TypeScript, Azure Speech-to-Text, safe text injection, adaptive suggestions, privacy controls |
+| [**Clean Express API**](https://github.com/Allysson-Rodrigues/clean-express-api) | Backend Architecture Baseline | Node.js ESM, TypeScript, Clean Architecture, TDD, structured validation & error contracts |
+| [**Backend TS Foundations**](https://github.com/Allysson-Rodrigues/backend-ts-foundations) | Production API Boilerplate | TypeScript & Express foundation with strict typing, linting, and CI discipline |
+| [**TradingView Indicator**](https://github.com/Allysson-Rodrigues/tradingview-indicator) | Quantitative / Pine Script | Structured technical analysis indicator suite (ICT FVG + RSI) for TradingView |
+| [**Dotfiles (Fedora Linux)**](https://github.com/Allysson-Rodrigues/dotfiles) | Linux Workstation & Ops | Zsh + Starship, Ghostty, fnm, rootless Podman, Restic/Rclone systemd backups, Git Delta & SSH commit signing |
 
 ---
 
-## MCP Surface
-<p>
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-MCP-3FCF8E?style=flat&logo=supabase&logoColor=white" />
-  <img alt="TestSprite" src="https://img.shields.io/badge/TestSprite-MCP-6B7280?style=flat" />
-  <img alt="Stripe" src="https://img.shields.io/badge/Stripe-MCP-635BFF?style=flat&logo=stripe&logoColor=white" />
-  <img alt="Sentry" src="https://img.shields.io/badge/Sentry-MCP-362D59?style=flat&logo=sentry&logoColor=white" />
-  <img alt="Clerk" src="https://img.shields.io/badge/Clerk-MCP-000000?style=flat&logo=clerk&logoColor=white" />
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-MCP-4285F4?style=flat&logo=google&logoColor=white" />
-</p>
+## Governed Agentic Workflow Architecture
 
-I use MCP surfaces where they improve context transfer, reduce manual friction, and keep tool boundaries explicit.
+I treat AI coding agents as composable components inside a repository-governed control plane rather than ad-hoc chat sessions:
+
+```text
+workspace/
+├── AGENTS.md                 # Slim multi-runtime startup & execution contract
+├── governance/               # Precedence ladder, decision protocol, ADRs, eval suites
+├── .agents/
+│   ├── agents/               # Versioned specialist subagents (review, debug, db, ops, ui)
+│   ├── hooks/                # Unit-tested pre/post safety & task-guard hooks
+│   ├── plugins/              # Scoped MCP workspace plugins
+│   └── skills/               # Curated, hash-locked operational skills
+├── scripts/governance/       # Deterministic health, policy, secret-scan & CI gates
+├── 00-inbox/                 # Transient triage surface
+├── 01-projects/              # Isolated Git repositories (independent boundaries)
+├── 02-areas/                 # Ongoing operational domains
+├── 03-resources/             # Reference & compiled knowledge layer
+└── 04-archives/              # Completed & superseded records
+```
+
+### Multi-Agent & MCP Surface
+
+| Layer | Tools & Surfaces |
+| :--- | :--- |
+| **Agent Runtimes** | Antigravity CLI (`agy`), Claude Code, Codex CLI, Gemini CLI, OpenCode |
+| **Local Memory & Knowledge** | `ai-memory` (local SQLite + on-device embeddings + OKF v0.2 wiki), Obsidian Vault MCP |
+| **Engineering MCP Bridges** | GitHub, Linear, Sentry, Playwright, Shadcn, TestSprite, Stitch, Workspace Explorer |
 
 ---
 
 ## Technical Stack
 
 | Category | Technologies |
-| :------- | :----------- |
-| **Languages & Runtime** | JavaScript (ES6+), TypeScript, Node.js |
-| **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui |
-| **Backend** | Express.js, REST APIs, Clean Architecture |
-| **Databases** | SQLite, PostgreSQL, Prisma |
-| **Infra & Delivery** | Docker, Linux CLI, Git, GitHub, Vercel |
-
----
-
-## Roadmap (2026)
-- Strengthen end-to-end projects with auth, observability, and deployment discipline.
-- Publish sharper backend baselines with better contracts and operational safeguards.
-- Keep refining AI-assisted workflows without relaxing verification standards.
-- Keep profile and project documentation aligned with active delivery work.
-
----
-
-
-## Workspace Snapshot
-
-A live view of my current local workspace architecture, optimized for agentic development:
-
-```text
-projetos/
-├── 01-projetos/        # Active projects (frontend & backend apps)
-├── 02-pacotes/         # Shared packages (e.g., UI kits, libraries)
-├── 03-playground/      # Sandboxes and experiments
-├── 04-docs/            # Auxiliary or legacy material
-├── 05-arquivo/         # Historical, paused, and temporary material
-├── 06-scripts/         # Workspace automation and CLI tooling
-├── 07-github/          # Local mirror of external repositories
-├── 08-operacional/     # Backups, artifacts, and operational logs
-├── docs/               # Canonical documentation hub
-├── tests/              # End-to-end and governance testing
-├── tasks/              # Active sprint, lessons, and progress tracking
-├── plans/              # Transient implementation plans (TDP mode)
-├── skills/             # Antigravity/Agent extensions and specific toolsets
-├── .agent/             # Agent rules and workflows (Antigravity/Gemini/Claude)
-└── mcp-servers/        # Local Model Context Protocol servers
-```
-
----
-
-## Links
-<p>
-  <a href="https://allyssonrodrigues.dev" target="_blank">
-    <img alt="Website" src="https://img.shields.io/badge/Website-allyssonrodrigues.dev-0F172A?style=flat&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://g.dev/AllyssonRodrigues">
-    <img alt="Google Dev" src="https://img.shields.io/badge/g.dev-AllyssonRodrigues-4285F4?style=flat&logo=google&logoColor=white" />
-  </a>
-  <a href="mailto:contato@allyssonrodrigues.dev">
-    <img alt="Email" src="https://img.shields.io/badge/Email-contato%40allyssonrodrigues.dev-EA4335?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://x.com/AllyssonRodriig">
-    <img alt="X" src="https://img.shields.io/badge/X-@AllyssonRodriig-111827?style=flat&logo=x&logoColor=white" />
-  </a>
-</p>
-
-<!-- Last contribution: 2026-12-27T23:43:19-03:00 (Automated Daily Session) -->
+| :--- | :--- |
+| **Languages & Runtime** | TypeScript, JavaScript (ES6+), Node.js, PowerShell, Bash, Python, SQL |
+| **Frontend** | React, Next.js, Vite, Tailwind CSS, shadcn/ui, Playwright |
+| **Backend & Data** | Express.js, REST APIs, Clean Architecture, PostgreSQL, SQLite, Prisma |
+| **Linux, Infra & Security** | Fedora Workstation, Rootless Podman, Docker, systemd, Restic/Rclone, GitHub Actions (SHA-pinned), SSH Commit Signing |
